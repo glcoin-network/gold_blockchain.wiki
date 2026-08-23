@@ -3,7 +3,7 @@ $ sudo apt-get install python3 python3-venv
 or
 $ sudo yum install -y python3
 Download gold-blockchain
-git clone https://github.com/glcoin-network/gold-blockchain.git -b latest --recurse-submodules
+git clone https://github.com/glcoin-network/gold_blockchain.git -b latest --recurse-submodules
 Change directory
 cd gold-blockchain
 Install dependencies
