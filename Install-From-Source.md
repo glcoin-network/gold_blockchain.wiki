@@ -12,7 +12,7 @@ git clone https://github.com/glcoin-network/gold_blockchain.git -b latest --recu
 ```
 # Change directory
 ```
-cd gold-blockchain
+cd gold_blockchain
 ```
 # Install dependencies
 ```
